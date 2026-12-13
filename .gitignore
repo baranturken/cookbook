@@ -1,0 +1,5 @@
+# Working material that stays local: downloaded video captions and frames, the claude.ai artifact copy, test output
+sources/
+cookbook/
+recipes/
+.playwright-mcp/
