@@ -116,12 +116,12 @@ var RECIPES=[
     {id:'nsauce',title:'Noodle sosunu karıştır',html:'<p class="lead">Tavuk beklerken noodle sos kasesinde karıştır:</p><ul class="big"><li>{soy@nsauce} soya sosu</li><li>{honey@nsauce} bal</li><li>{vinegar@nsauce} sirke</li></ul>'},
     {id:'coat',title:'Nişastayı bula',timer:{key:'rest',label:'Nişasta dinlenmesi',presets:[5],msg:'Nişasta yumurtanın nemini çekti. Tavukları air fryer’a diz.'},html:
       '<p class="lead">Marine tavuğu nişasta tabağında iyice kapla: {starch@starch} mısır nişastası.</p><div class="note">Air fryer’ı şimdi <b>200°C</b>’de ısıt (3–4 dk). Nişasta yumurtanın nemini çeksin, beyaz lekeler kalmasın.</div>'},
-    {id:'fry1',title:'Air fryer: 1. yarı',timer:{key:'fry1',label:'Air fryer, 1. yarı',presets:[5,6],msg:'Sepeti salla, kuru yerlere yağ sık, ikinci yarıya geç.'},html:
+    {id:'fry1',title:'Air fryer: 1. yarı',timer:{key:'fry1',label:'Air fryer, 1. yarı',presets:[5],msg:'Sepeti salla, kuru yerlere yağ sık, ikinci yarıya geç.'},html:
       '<ul class="big"><li>Tavukları <b>tek kat</b> diz.</li><li>Üstüne {oil@fryer} yağ sür ya da sık.</li><li><b>200°C</b>.</li></ul><div class="note">Kalabalıksa iki seferde pişir. Süre başlayınca sıradaki adıma geçip noodle suyunu kaynat.</div>'},
     {id:'boil',title:'Noodle’ı haşla',timer:{key:'boil',label:'Noodle haşlama',presets:[3,4],msg:'Noodle hazır. Süz ve haşlama suyundan ayırmayı unutma.'},html:
       '<ul class="big"><li>{noodle@npan} noodle</li><li>Paketteki süreden <b>1 dk kısa</b> haşla.</li><li>Süzmeden önce {water@hsauce} haşlama suyu ayır.</li></ul>'},
-    {id:'fry2',title:'Salla ve çevir: 2. yarı',timer:{key:'fry2',label:'Air fryer, 2. yarı',presets:[5,6],msg:'Tavuğa bak: altın sarısı olmalı, içi pembe kalmamalı. Sosa geç.'},html:
-      '<p class="lead">Sepeti salla. Kuru kalan yerlere biraz daha yağ sık.</p><div class="note">Süre sürerken sıradaki iki adımı (noodle ve sos) hazırla.</div>'},
+    {id:'fry2',title:'Salla ve çevir: 2. yarı',timer:{key:'fry2',label:'Air fryer, 2. yarı',presets:[4,5],msg:'En büyük parçayı ortadan kes: içi beyaz ve sulu olmalı, pembe kalmamalı. Pembeyse 1 dk daha. Sosa geç.'},html:
+      '<p class="lead">Sepeti salla. Kuru kalan yerlere biraz daha yağ sık.</p><div class="note">2 cm küp için toplam 9 dk (5 + 4) yeter; 6 + 6 kurutuyor. Parçalar büyükse 5 dk seç.</div><div class="note">Süre sürerken sıradaki iki adımı (noodle ve sos) hazırla.</div>'},
     {id:'aroma',title:'Noodle tavası',html:
       '<p class="lead">Geniş tavada yağı ısıt, <b>30 sn</b> kavur:</p><ul class="big"><li>{oil@npan} sıvı yağ</li><li>{garlic@npan} sarımsak <span class="alt">(ince kıyılmış)</span></li><li>{onion@npan} taze soğan, beyaz kısımlar</li><li>{flakes@npan} pul biber</li></ul><p class="lead">Sonra noodle’ı, noodle sosunu ve haşlama suyunu ekle. Yüksek ateşte <b>1–2 dk</b> çevir.</p><div class="note">Sarımsak yanmasın. Bitince tabaklara al.</div>'},
     {id:'hsauce',title:'Bal-sarımsak sosu',timer:{key:'hsauce',label:'Sos',presets:[2,3],msg:'Sos koyulaştı. Çıtır tavuğu ekle.'},html:
