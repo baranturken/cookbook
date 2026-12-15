@@ -34,6 +34,14 @@ var CAT={
   sesoil:{tr:'susam yağı',en:'sesame oil',aisle:'sos',fam:'v'},
   sambal:{tr:'sambal oelek',en:'sambal oelek',aisle:'sos',fam:'v'},
   sriracha:{tr:'sriracha',en:'sriracha',aisle:'sos',fam:'v'},
+  wings:{tr:'tavuk kanat',en:'chicken wings',aisle:'kasap',fam:'g'},
+  oliveoil:{tr:'zeytinyağı',en:'olive oil',aisle:'sos',fam:'v',ml:true},
+  tpaste:{tr:'domates salçası',en:'tomato paste',aisle:'sos',fam:'v'},
+  mustard:{tr:'hardal',en:'mustard',aisle:'sos',fam:'v'},
+  yogurt:{tr:'yoğurt',en:'yogurt',aisle:'sut',fam:'v'},
+  milk:{tr:'süt',en:'milk',aisle:'sut',fam:'v',ml:true},
+  paprika:{tr:'toz kırmızı biber',en:'paprika',aisle:'baharat',fam:'v'},
+  thyme:{tr:'kekik',en:'dried thyme',aisle:'baharat',fam:'v'},
   water:{tr:'su',en:'water',fam:'v',nobuy:true},
   pastawater:{tr:'haşlama suyu',en:'noodle water',fam:'v',nobuy:true}
 };
@@ -187,4 +195,39 @@ var RECIPES=[
     {id:'chili',title:'Acı sarımsak sosu',html:'<p class="lead">Kasede karıştır, pişmez:</p><ul class="big"><li>{garlic@chili} sarımsak</li><li>{ginger@chili} zencefil</li><li>{sambal@chili} sambal</li><li>{sriracha@chili} sriracha</li><li>{broth@chili} tavuk suyu</li><li>{lime@chili} limon, suyunu sık</li><li>{sugar@chili} şeker</li></ul>'},
     {id:'rest',title:'Tavuğu çıkar, pirinç dinlensin',timer:{key:'rest',label:'Pirinç dinleniyor',presets:[10],msg:'Pirinç hazır. Tabağa al.'},html:'<ul class="big"><li>Tavuğu tencereden al.</li><li>Kapağı kapat, pirinç <b>10 dk</b> dinlensin.</li><li>Tavuğu dilimle.</li></ul><div class="note">En kalın yeri kes: içi pembe olmamalı, suyu berrak akmalı (termometre varsa 74°C). Değilse tencereye geri koy, kapağı kapat, birkaç dk daha.</div>'},
     {id:'serve',title:'Servis et',html:'<p class="lead">Tabağa bir kepçe pilav, üstüne dilimlenmiş tavuk ve iki sos.</p><ul class="big"><li>{onion@top} taze soğan</li><li>{cucumber@top} salatalık</li><li>{cilantro@top} kişniş</li></ul><div class="note good">Afiyet olsun.</div>'}]
+},
+{
+  id:'oven-chicken-wings', title:'Fırında mangal tadında tavuk kanat', en:'Oven-baked BBQ-style chicken wings', creator:'Nurgül Kotan (@canfeezam)', platform:'Instagram Reels',
+  url:'https://www.instagram.com/reel/Dg8XStQgiOS/', dur:'', time:'1 sa 45 dk (çoğu marine)', base:4, tags:['tavuk','fırın','marine'],
+  verified:'Tüm miktarlar, marine süresi, 220°C fansız ve 40–45 dk videonun açıklamasından. 1,5 kg kanadı 4 kişilik saydım.',
+  estimated:'Air fryer seçeneği ve tatlı kaşığı = 2 çay kaşığı, çay bardağı = 100 ml çevirileri benim.',
+  parts:[
+    {id:'sauce',name:'Sos kasesi',hint:'hepsini karıştır, tavukla harmanla'},
+    {id:'top',name:'Servis',hint:'isteğe bağlı'}],
+  ings:[
+    {i:'wings',s:'v',note:'tüyleri temizlenmiş, üstlerine bıçakla birkaç çizik',uses:[{p:'sauce',q:1500}]},
+    {i:'oliveoil',s:'v',uses:[{p:'sauce',q:12}]},
+    {i:'tpaste',s:'v',uses:[{p:'sauce',q:3}]},
+    {i:'yogurt',s:'v',note:'dolu kaşık',uses:[{p:'sauce',q:6}]},
+    {i:'mustard',s:'v',note:'dolu kaşık',uses:[{p:'sauce',q:2}]},
+    {i:'milk',s:'v',note:'yarım çay bardağı',uses:[{p:'sauce',q:10}]},
+    {i:'paprika',s:'v',uses:[{p:'sauce',q:2}]},
+    {i:'garlic',s:'v',note:'ezilmiş',uses:[{p:'sauce',q:2}]},
+    {i:'honey',s:'v',note:'dolu kaşık',uses:[{p:'sauce',q:2}]},
+    {i:'thyme',s:'v',uses:[{p:'sauce',q:2}]},
+    {i:'salt',s:'v',uses:[{p:'sauce',q:3}]},
+    {i:'pepper',s:'v',note:'4 kişilikte ½ çk',uses:[{p:'sauce',q:1}]},
+    {i:'flakes',s:'v',opt:true,note:'acı seviyorsan, miktar senin',uses:[{p:'sauce',q:1}]}],
+  equip:[
+    {id:'board',n:'Kesme tahtası ve bıçak',en:'cutting board, knife',use:'kanatlara çizik'},
+    {id:'bowl',n:'Büyük kase',en:'large bowl',use:'sos ve marine; streç film ya da kapak'},
+    {id:'spoons',n:'Ölçü kaşıkları',en:'measuring spoons',use:'yk ve çk ölçüleri'},
+    {id:'tray',n:'Fırın tepsisi ve yağlı kağıt',en:'baking tray, parchment',use:'kanatları dizmek'},
+    {id:'oven',n:'Fırın ya da air fryer',en:'oven or air fryer',use:'220°C fansız; 1 kişilikse air fryer'}],
+  steps:[
+    {id:'station',title:'Hazırlık istasyonu',station:['Kanatlarda tüy kaldıysa temizle.','Her kanadın üstüne bıçakla 2–3 çizik at, sos içine işlesin.','Sarımsağı ez.']},
+    {id:'sauce',title:'Sosu karıştır',html:'<p class="lead">Büyük kasede hepsini karıştır:</p><ul class="big"><li>{oliveoil@sauce} zeytinyağı</li><li>{tpaste@sauce} domates salçası</li><li>{yogurt@sauce} yoğurt</li><li>{mustard@sauce} hardal</li><li>{milk@sauce} süt</li><li>{paprika@sauce} toz kırmızı biber</li><li>{garlic@sauce} sarımsak</li><li>{honey@sauce} bal</li><li>{thyme@sauce} kekik</li><li>{salt@sauce} tuz</li><li>{pepper@sauce} karabiber</li><li>{flakes@sauce} pul biber</li></ul>'},
+    {id:'marinate',title:'Harmanla, buzdolabına',timer:{key:'marinate',label:'Marine',presets:[60,120],msg:'Marine tamam. Fırını 220°C’ye (fansız) ısıtmaya başla.'},html:'<ul class="big"><li>{wings@sauce} kanadı sosla iyice harmanla, her yeri kaplansın.</li><li>Üstünü kapat, buzdolabında <b>en az 1–2 saat</b>.</li></ul><div class="note">Vaktin varsa daha uzun bekletmek lezzeti artırır; bir gece de olur. Bitmeden 15 dk önce fırını ısıtmaya başla.</div>'},
+    {id:'bake',title:'Fırına ver',timer:{key:'bake',label:'Fırın, 220°C',presets:[40,45],msg:'Kızardı mı bak: dışı koyu kızıl, en kalın kanadın içi pembe olmamalı. Değilse 5 dk daha.'},html:'<ul class="big"><li>Yağlı kağıt serili tepsiye <b>aralıklı</b> diz, üst üste binmesin.</li><li>Önceden ısıtılmış <b>220°C fansız</b> (alt-üst) fırın, orta raf.</li><li><b>40–45 dk</b>, güzelce kızarana kadar.</li></ul><div class="note">Air fryer seçeneği (tahmin): 200°C, 20–24 dk, yarısında çevir, tek kat diz.</div>'},
+    {id:'serve',title:'Servis et',html:'<p class="lead">Dışı nar gibi kızarmış, içi yumuşacık.</p><div class="note good">Afiyet olsun. Sıcakken ye.</div>'}]
 }];
